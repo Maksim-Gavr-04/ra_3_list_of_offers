@@ -11,7 +11,7 @@ interface ListingItemProps {
 const modifyTitle = (title: string) => {
   if (title.length > 50) {
     const result = /\S.{1,49}(?=$|\s)/.exec(title);
-    if (result) return result[0];
+    if (result) return result[0] + '…';
   }
   return title;
 };
